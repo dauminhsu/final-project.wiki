@@ -19,4 +19,3 @@
 
 # Интерфейс при рисовании кругов
 ![image](https://github.com/dauminhsu/final-project/assets/102160930/849eac54-2078-496b-8338-d15b3660369d)
-
